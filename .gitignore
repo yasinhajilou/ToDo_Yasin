@@ -1,0 +1,49 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency directories
+jspm_packages/
+
+# Build output
+dist/
+build/
+
+# Expo
+.expo/
+.expo-shared/
+
+# macOS
+.DS_Store
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+
+# Misc
+*.swp
+.idea/
+.vscode/
+
+# Images output
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+# Coverage directory
+coverage/
+
+# Expo assets
+assets/**/*.db
+assets/**/*.sqlite
